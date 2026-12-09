@@ -1,0 +1,6 @@
+{
+  "name": "AR Computer Explorer",
+  "description": "Interactive 3D and Augmented Reality computer hardware explorer, virtual PC assembly simulator, and technical learning lab for mobile and desktop.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
