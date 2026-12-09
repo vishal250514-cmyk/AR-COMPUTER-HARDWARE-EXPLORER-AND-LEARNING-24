@@ -6,9 +6,9 @@ import {defineConfig} from 'vite';
 import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
-  const isPages = process.env.GITHUB_PAGES === 'true';
-  return {
-    base: isPages ? './' : '/',
+ const isPages = process.env.GITHUB_PAGES === 'true';
+return {
+  base: isPages ? '/AR-COMPUTER-HARDWARE-EXPLORER-AND-LEARNING-24/' : '/',
     plugins: [
       react(),
       tailwindcss(),
